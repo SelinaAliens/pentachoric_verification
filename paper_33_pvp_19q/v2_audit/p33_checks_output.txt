@@ -1,0 +1,9 @@
+Heron r2 (ibm_kingston): gap 0.1140; file sigma 3.34; cell-spread sem 0.0341 -> 3.34; shot-noise se 0.0058 -> 19.8; cycled-anti +0.0618; argmax ['g', 'a', 'b']; file verdict: WEAK PASS (substrate + rotation + cross-
+Eagle r3 (ibm_strasbourg/brussels): gap 0.0949; file sigma 3.48; cell-spread sem 0.0273 -> 3.48; shot-noise se 0.0059 -> 16.2; cycled-anti +0.0555; argmax ['b', 'a', 'b']; file verdict: WEAK PASS (substrate + rotation + cross-
+ideal file keys: ['observable', 'backend', 'noise_model', 'parameters', 'thresholds', 'measurement', 'verdict', 'timestamp']
+{'S_raw': '...', 'S_raw_sem': '...', 'S_mean': 0.494614046475469, 'S_mean_sem': 0.00235287461514701, 'S_pass': True, 'R_matrix': '...', 'R_matrix_sem': '...', 'R_cycled': 0.6611601715618305, 'R_off': 0.5018402609550987, 'R_gap': 0.15931991060673178, 'R_gap_sem': 0.004018018448222847, 'R_sigma': 39.65136364100029, 'R_pass': True, 'T_matrix': '...', 'T_matrix_sem': '...', 'T_gap': 0.0, 'T_gap_sem': 0.004013284910587346, 'T_pass': True, 'F_summary': '...', 'F_pass_strict': False, 'P_matrix': '...', 'P_matrix_sem': '...', 'P_diag': 0.5797696201940906, 'P_off': 0.5797696201940906, 'P_gap': 0.0, 'P_gap_sem': 0.004013284910587346, 'P_pass': True}
+rand_internal random circuits with paper-gap >= 0.1618: 3 of 20; |gap| >= 0.1618: 3
+rand_all random circuits with paper-gap >= 0.1618: 0 of 20; |gap| >= 0.1618: 0
+['alpha', 'alpha', 'alpha'] [0.387  0.6289 0.6548]
+['beta', 'gamma', 'alpha'] [0.4236 0.6046 0.6376]
+['gamma', 'beta', 'alpha'] [0.321  0.6725 0.6488]

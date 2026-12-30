@@ -1,0 +1,39 @@
+P-gate angles per step (units of 2pi/3): [0.325 0.315 0.288 0.25  0.213 0.185 0.175 0.185 0.212 0.25  0.288 0.315]
+sum over one period: 6.2832 rad = 3.0000 x 2pi/3
+P_forward diag at phi=1: [1.  +0.j    0.54-0.841j 0.54+0.841j 1.  +0.j   ]
+full internal step, n=1: |<Y|U^n|X>| rows X=a,b,g
+[[0.627 0.641 0.298]
+ [0.609 0.528 0.07 ]
+ [0.135 0.256 0.939]]  argmax ['b', 'a', 'g']
+full internal step, n=2: |<Y|U^n|X>| rows X=a,b,g
+[[0.275 0.671 0.523]
+ [0.634 0.437 0.133]
+ [0.361 0.414 0.809]]  argmax ['b', 'a', 'g']
+full internal step, n=3: |<Y|U^n|X>| rows X=a,b,g
+[[0.677 0.166 0.548]
+ [0.277 0.885 0.295]
+ [0.627 0.427 0.634]]  argmax ['a', 'b', 'g']
+P gate only, n=1: |<Y|U^n|X>| rows X=a,b,g
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]  argmax ['a', 'b', 'g']
+P gate only, n=2: |<Y|U^n|X>| rows X=a,b,g
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]  argmax ['a', 'b', 'g']
+P gate only, n=3: |<Y|U^n|X>| rows X=a,b,g
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]  argmax ['a', 'b', 'g']
+rotations only, n=1: |<Y|U^n|X>| rows X=a,b,g
+[[0.175 0.594 0.594]
+ [0.594 0.543 0.   ]
+ [0.594 0.    0.543]]  argmax ['b', 'a', 'a']
+rotations only, n=2: |<Y|U^n|X>| rows X=a,b,g
+[[0.939 0.208 0.208]
+ [0.208 0.956 0.   ]
+ [0.208 0.    0.956]]  argmax ['a', 'b', 'g']
+rotations only, n=3: |<Y|U^n|X>| rows X=a,b,g
+[[0.504 0.521 0.521]
+ [0.521 0.676 0.   ]
+ [0.521 0.    0.676]]  argmax ['b', 'b', 'g']
