@@ -1,0 +1,43 @@
+== A. isolated merkabits (J_intra = 0), J_mem = 0.5
+n_compute = 1, J_intra = 0
+[[0.3102 0.7147 0.6053]
+ [0.7887 0.3141 0.4392]
+ [0.4846 0.623  0.607 ]]
+  cycled 0.6724  anti-cycled 0.5462  diagonal 0.4104  paper gap (cycled - other six) +0.1941  cycled - anti +0.1262  argmax per row ['b', 'a', 'b']
+n_compute = 2, J_intra = 0
+[[0.6508 0.5744 0.4434]
+ [0.551  0.582  0.5101]
+ [0.4715 0.611  0.6273]]
+  cycled 0.5351  anti-cycled 0.5186  diagonal 0.6200  paper gap (cycled - other six) -0.0342  cycled - anti +0.0165  argmax per row ['a', 'b', 'g']
+n_compute = 3, J_intra = 0
+[[0.7063 0.4461 0.4984]
+ [0.5067 0.644  0.5614]
+ [0.5573 0.6437 0.519 ]]
+  cycled 0.5496  anti-cycled 0.5216  diagonal 0.6231  paper gap (cycled - other six) -0.0228  cycled - anti +0.0280  argmax per row ['a', 'b', 'b']
+
+== B. J_intra dependence at n_compute = 1
+  J_intra=0.05: gap +0.1929 cycled-anti +0.1180 argmax ['b', 'a', 'b']
+  J_intra=0.1: gap +0.1618 cycled-anti +0.0857 argmax ['g', 'a', 'b']
+  J_intra=0.2: gap +0.0629 cycled-anti +0.0288 argmax ['b', 'a', 'a']
+  J_intra=0.3: gap +0.0055 cycled-anti -0.0431 argmax ['b', 'a', 'a']
+
+== C. random baseline, 100 circuits each, J_mem = 0.5, n_compute = 1
+  rand_internal: gap >= 0.1618 in 6/100; paper's cycle by argmax in 8/100; any 3-cycle in 16/100; gap mean +0.001 sd 0.102
+  rand_all: gap >= 0.1618 in 0/100; paper's cycle by argmax in 2/100; any 3-cycle in 5/100; gap mean -0.007 sd 0.052
+
+== D. noisy read-out, 400 trajectories per written label (exact P0 per trajectory)
+  p = 0.0: overlap matrix
+[[0.387  0.6289 0.6548]
+ [0.6979 0.3594 0.5214]
+ [0.5686 0.6233 0.5159]]
+   P0 standard error (max) 0.0000; gap +0.1618; cycled-anti +0.0857; argmax ['g', 'a', 'b']; row alpha: P0(gamma) - P0(beta) = +0.0166 +- 0.0000
+  p = 0.003: overlap matrix
+[[0.4328 0.6113 0.6192]
+ [0.6613 0.4216 0.5279]
+ [0.5577 0.6069 0.516 ]]
+   P0 standard error (max) 0.0034; gap +0.1179; cycled-anti +0.0635; argmax ['g', 'a', 'b']; row alpha: P0(gamma) - P0(beta) = +0.0049 +- 0.0037
+  p = 0.005: overlap matrix
+[[0.4616 0.5881 0.5905]
+ [0.6474 0.4449 0.5205]
+ [0.5551 0.5983 0.5166]]
+   P0 standard error (max) 0.0040; gap +0.0976; cycled-anti +0.0575; argmax ['g', 'a', 'b']; row alpha: P0(gamma) - P0(beta) = +0.0014 +- 0.0049
